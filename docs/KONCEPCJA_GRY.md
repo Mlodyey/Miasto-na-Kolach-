@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.2 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.3 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -36,6 +36,13 @@ Najpierw mechaniki jednoosobowe. Potem wspólne podziemne miasto, handel, warszt
 - Początkowo patrole generowane losowo poza polem widzenia, zgodnie z lokalizacją, wartością obiektów i poziomem zagrożenia. Bez budowania rzeczywistych baz, fabryk i gospodarki maszyn na tym etapie. Pełna symulacja przeciwnika to opcja późniejsza.
 - Multiplayer: gracze mogą łączyć bunkry i tworzyć wspólne miasta, dzielić zadania (konstrukcja, energetyka, odzysk, obrona), budować sieci radarowe i wieżyczki oraz wspólnie patrolować teren. Duże miasto może zwiększać zainteresowanie maszyn, a jednocześnie utrzymywać bezpieczną strefę dzięki obronie. Kontrola sektora nie oznacza automatycznego wyzerowania zagrożenia.
 - Docelowo bezpieczne szlaki między miastami, konwoje i handel. Już przy projektowaniu sektorów przewidzieć kontrolę przez gracza lub społeczność, lecz wdrożenie miast i multiplayera pozostawić na później.
+
+## Kondygnacje, widok pełnoekranowy i adaptacja ruin
+- Wspólny system kondygnacji we wszystkich trybach świata i konstruktora, dla budynków, bunkrów i pojazdów. Przyciski +/−, wskaźnik poziomu: 0 powierzchnia, ujemne pod ziemią, dodatnie powyżej; dla pojazdów poziomy względem ich własnej podstawy. Numer kondygnacji i rzeczywista wysokość to odrębne dane.
+- Przełączanie oglądanej kondygnacji nie przenosi postaci; fizyczne przejście wymaga schodów, drabiny lub windy. Brak sztywnego projektowego limitu pięter; ograniczenia wynikają z materiałów, fundamentów, nośności, a w pojazdach także stabilności i obciążenia ramy. Limity techniczne do prototypowania.
+- Widok warstwowy: wyższe kondygnacje i dach ukrywane podczas oglądania wnętrza wybranego piętra. Półprzezroczysty obrys sąsiedniej kondygnacji, zwłaszcza ścian, słupów i belek poniżej przy nadbudowie, pozwala zachować ciągłość podpór.
+- Tryb pełnoekranowego rzutu kondygnacji: kamera z góry pod kątem izometrycznym, dopasowanie kadru do całej powierzchni wybranego piętra (również w wielopiętrowym pojeździe), bez zasłaniania przez wyższe poziomy. Roboczo opcja przybliżania i przesuwania oraz powrotu do zwykłego widoku 3D. Na telefonie maksymalizacja obszaru roboczego w obrębie dostępnego ekranu.
+- Ruiny można rozbierać, naprawiać, rozbudowywać i adaptować na bazę, również naziemną, jeśli zapewniono ochronę przed skażeniem i maszynami. Zamykane drzwi z kluczem blokują normalne wejście nieuprawnionym graczom; później klucze dla współpracowników i uprawnienia miasta. Zasady włamań, przejmowania budynków i ochrony przed destrukcyjnym PvP pozostają do ustalenia.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
