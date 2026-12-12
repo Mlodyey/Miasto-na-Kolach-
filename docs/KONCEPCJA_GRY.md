@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.1 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.2 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -26,6 +26,16 @@ Rozbudowa pomieszczeń z odzyskanych materiałów, szczelność, izolacja, śluz
 
 ## Rozwój społeczny (później)
 Najpierw mechaniki jednoosobowe. Potem wspólne podziemne miasto, handel, warsztaty, produkcja, wynajem, konwoje, pomoc drogowa i radio. Współpraca z praktycznych potrzeb, nie przymus. Prywatna baza chroniona podczas nieobecności; unikać destrukcyjnego PvP. Śmierć nie kończy gry; roboczo odrodzenie w bazie i możliwość odzyskania porzuconego pojazdu.
+
+## Zagrożenie technologiczne i kontrola świata (ustalenia 12 grudnia 2026)
+- Autonomiczna AI kontroluje powierzchnię. Skażenie i patrole uzasadniają start pod ziemią; później możliwe bezpieczne bazy naziemne i mobilne miasta.
+- Typy maszyn rozwijane etapami: drony zwiadowcze, mechaniczne psy, androidy, ciężkie roboty i autonomiczne pojazdy. Odzysk elektroniki, czujników, silników i akumulatorów. Drony w widoku izometrycznym mają widoczne śmigła, wysokość i cień.
+- Każdy gracz od początku ma minimapę z podstawowym wykrywaniem zagrożeń. Radary pojazdów, budynków i własnych dronów zwiększają zasięg oraz umożliwiają oddalenie minimapy i współdzielenie danych. Własne drony zwiadowcze ograniczone energią i łącznością. Zasięgi do wyważenia.
+- Świat dzielimy na niewidoczne sektory: naturalne zagęszczenie maszyn, regionalny poziom zainteresowania działalnością graczy oraz docelowo niezależny poziom kontroli terenu. Więcej maszyn w rejonach miejskich i przemysłowych; wartościowe budynki mają silniejszą ochronę.
+- Eskalacja od zwykłych patroli przez dodatkowy zwiad i aktywne poszukiwania do ataków na bazę i ciężkich jednostek. Liczba poziomów nie jest zamknięta. Zagrożenie może spadać po ograniczeniu aktywności; przenosiny pozwalają opuścić niebezpieczny sektor.
+- Początkowo patrole generowane losowo poza polem widzenia, zgodnie z lokalizacją, wartością obiektów i poziomem zagrożenia. Bez budowania rzeczywistych baz, fabryk i gospodarki maszyn na tym etapie. Pełna symulacja przeciwnika to opcja późniejsza.
+- Multiplayer: gracze mogą łączyć bunkry i tworzyć wspólne miasta, dzielić zadania (konstrukcja, energetyka, odzysk, obrona), budować sieci radarowe i wieżyczki oraz wspólnie patrolować teren. Duże miasto może zwiększać zainteresowanie maszyn, a jednocześnie utrzymywać bezpieczną strefę dzięki obronie. Kontrola sektora nie oznacza automatycznego wyzerowania zagrożenia.
+- Docelowo bezpieczne szlaki między miastami, konwoje i handel. Już przy projektowaniu sektorów przewidzieć kontrolę przez gracza lub społeczność, lecz wdrożenie miast i multiplayera pozostawić na później.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
