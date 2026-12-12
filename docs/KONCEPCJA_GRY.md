@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.7 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.8 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -60,6 +60,13 @@ Ta sekcja zastępuje wcześniejsze założenia o szczegółowej analizie sił na
 - Na komputerze najechanie kursorem, na telefonie pojedyncze dotknięcie elementu pokazuje jego parametry. Sam podgląd nie przesuwa ani nie modyfikuje elementu.
 - Panel: nazwa, materiał, długość, szerokość, wysokość, grubość (dla profili grubość ścianki), masa, maksymalna i pozostała wytrzymałość w punktach, stan techniczny w procentach. Dla zespołów również liczba składowych; dane aktualizowane po zmianie wymiarów, scaleniu lub uszkodzeniu.
 - Przy scalaniu identycznych elementów pokazać wybór: zwiększ grubość (warstwy), zwiększ powierzchnię (wzdłuż lub w poprzek), a dla profili odpowiedni kierunek zwiększenia obrysu. Podgląd parametrów wyniku przed zatwierdzeniem. Szczegółowe reguły dopasowania zależne od geometrii.
+
+## Materiały, obróbka i narzędzia — MVP
+- Zastąpić wcześniejszy katalog profili czterema prostymi elementami: pełna prostokątna sztabka stalowa, kantówka drewniana, blacha stalowa i płyta drewniana. Bazowa długość sztabki 25 cm, bazowy obrys płyt 25 × 25 cm. Pozostałe wymiary do wyważenia. Bez rur i okrągłych elementów na początku.
+- Te same materiały służą do konstrukcji i receptur. Można je docinać, skracać i scalać; pozostałości zachowują wymiary i masę, wracają do ekwipunku. Receptury sprawdzają materiał i wymagane wymiary, zużywają składniki i tworzą gotowy przedmiot gry.
+- Przykładowa umowna receptura kilofa: dwie sztabki stalowe po 25 cm oraz kantówka drewniana długości 1 m. Pozostałe narzędzia początkowe: łom, młotek, łopata, siekiera; receptury do wyważenia. Narzędzia mają stan i skuteczność zależną od zastosowania. Broń palna odłożona.
+- Poligon z nieograniczonym katalogiem czterech elementów; boczny przewijany ekwipunek w siatce ze stronami. Dotknięcie zaznacza i podświetla element, pokazuje parametry i umożliwia przenoszenie, obrót, montaż lub odłożenie.
+- Reguły montażu: sztabki i kantówki tworzą ramę, płyty poszycie i podłogi. Docelowo silnik mocowany do odpowiedniej ramy, wyposażenie mieszkalne wymaga odpowiedniej powierzchni, akumulator podstawy lub mocowania. Każdy przedmiot ma dopuszczalne typy montażu.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
