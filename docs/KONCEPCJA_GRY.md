@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.5 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.6 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -50,6 +50,11 @@ Ta sekcja zastępuje wcześniejsze założenia o szczegółowej analizie sił na
 - Element ma materiał, wymiary, grubość, masę (z objętości i gęstości), maksymalną wytrzymałość w punktach gry oraz stan techniczny 0–100%. Uszkodzenia zmniejszają pozostałą wytrzymałość; przy zerze element jest zniszczony.
 - Robocze wartości odniesienia dla grubości 10 mm: stal 1000 punktów, drewno 300 punktów. Automatyczne skalowanie grubością. Proponowany prosty wariant liniowy: HP_max = HP_10mm × grubość_mm / 10; przy 1 mm stal 100, drewno 30. Alternatywne skalowanie nieliniowe do ustalenia: podane w rozmowie przykłady 10 i około 1 punktu przy 1 mm nie wynikają z proporcji liniowej. Nie traktować punktów jako jednostek inżynieryjnych. Wpływ powierzchni i kształtu na HP do późniejszego wyważenia.
 - Zachować podstawową fizykę pojazdu: masa, nośność osi, moc silnika, przyczepność, spalanie i uproszczone uszkodzenia. Bez pełnego solvera konstrukcyjnego w MVP; proste reguły podparcia i montażu zamiast analizy naprężeń.
+
+## Scalanie materiałów i profili w konstruktorze
+- W MVP scalać elementy tego samego materiału, typu i identycznych wymiarów bazowych (dla płyt zgodny obrys). Nakładanie płyt na siebie zwiększa grubość: 1 + 1 mm = 2 mm; kolejne warstwy można dodawać. Analogicznie deski. Masa sumuje się, wytrzymałość maksymalna jest przeliczana według przyjętej uproszczonej reguły grubości. Scalanie nie naprawia automatycznie uszkodzeń.
+- Profile stalowe o zgodnym przekroju i długości można scalać bokiem (zwiększenie szerokości zespołu) lub jeden nad drugim (zwiększenie wysokości zespołu). Przykład: dwa profile 40 × 40 mm dają zespół o obrysie 80 × 40 albo 40 × 80 mm. Nie oznacza to litego przekroju ani zwiększenia grubości ścianek; masa jest sumą składowych. W MVP wytrzymałość zespołu profili to suma punktów składowych, bez obliczeń kierunkowych; zachować geometrię i położenie składowych na przyszłość.
+- Proponowany interfejs: dosunięcie zgodnych powierzchni, podgląd wyniku i zatwierdzenie scalenia. Różne materiały, nieregularne obrysy i szczegółowa mechanika połączeń później.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
