@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.6 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.7 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -55,6 +55,11 @@ Ta sekcja zastępuje wcześniejsze założenia o szczegółowej analizie sił na
 - W MVP scalać elementy tego samego materiału, typu i identycznych wymiarów bazowych (dla płyt zgodny obrys). Nakładanie płyt na siebie zwiększa grubość: 1 + 1 mm = 2 mm; kolejne warstwy można dodawać. Analogicznie deski. Masa sumuje się, wytrzymałość maksymalna jest przeliczana według przyjętej uproszczonej reguły grubości. Scalanie nie naprawia automatycznie uszkodzeń.
 - Profile stalowe o zgodnym przekroju i długości można scalać bokiem (zwiększenie szerokości zespołu) lub jeden nad drugim (zwiększenie wysokości zespołu). Przykład: dwa profile 40 × 40 mm dają zespół o obrysie 80 × 40 albo 40 × 80 mm. Nie oznacza to litego przekroju ani zwiększenia grubości ścianek; masa jest sumą składowych. W MVP wytrzymałość zespołu profili to suma punktów składowych, bez obliczeń kierunkowych; zachować geometrię i położenie składowych na przyszłość.
 - Proponowany interfejs: dosunięcie zgodnych powierzchni, podgląd wyniku i zatwierdzenie scalenia. Różne materiały, nieregularne obrysy i szczegółowa mechanika połączeń później.
+
+## Panel techniczny elementu
+- Na komputerze najechanie kursorem, na telefonie pojedyncze dotknięcie elementu pokazuje jego parametry. Sam podgląd nie przesuwa ani nie modyfikuje elementu.
+- Panel: nazwa, materiał, długość, szerokość, wysokość, grubość (dla profili grubość ścianki), masa, maksymalna i pozostała wytrzymałość w punktach, stan techniczny w procentach. Dla zespołów również liczba składowych; dane aktualizowane po zmianie wymiarów, scaleniu lub uszkodzeniu.
+- Przy scalaniu identycznych elementów pokazać wybór: zwiększ grubość (warstwy), zwiększ powierzchnię (wzdłuż lub w poprzek), a dla profili odpowiedni kierunek zwiększenia obrysu. Podgląd parametrów wyniku przed zatwierdzeniem. Szczegółowe reguły dopasowania zależne od geometrii.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
