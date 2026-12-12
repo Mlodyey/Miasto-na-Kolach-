@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.3 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.4 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -38,6 +38,7 @@ Najpierw mechaniki jednoosobowe. Potem wspólne podziemne miasto, handel, warszt
 - Docelowo bezpieczne szlaki między miastami, konwoje i handel. Już przy projektowaniu sektorów przewidzieć kontrolę przez gracza lub społeczność, lecz wdrożenie miast i multiplayera pozostawić na później.
 
 ## Kondygnacje, widok pełnoekranowy i adaptacja ruin
+- Dwa przełączalne tryby prezentacji całego świata: widok rzeczywisty 3D (domy, ruiny, pojazdy i mapa w pełnej bryle, z dachami i wszystkimi kondygnacjami, naturalne zasłanianie obiektów) oraz widok kondygnacji (przekrój warstwowy z wyborem piętra). Przełącznik dostępny w świecie i konstruktorze; zmiana widoku nie zmienia położenia postaci ani stanu konstrukcji. W trybie rzeczywistym kamera pozostaje pod kątem izometrycznym i umożliwia oglądanie całych obiektów bez automatycznego odsłaniania pięter.
 - Wspólny system kondygnacji we wszystkich trybach świata i konstruktora, dla budynków, bunkrów i pojazdów. Przyciski +/−, wskaźnik poziomu: 0 powierzchnia, ujemne pod ziemią, dodatnie powyżej; dla pojazdów poziomy względem ich własnej podstawy. Numer kondygnacji i rzeczywista wysokość to odrębne dane.
 - Przełączanie oglądanej kondygnacji nie przenosi postaci; fizyczne przejście wymaga schodów, drabiny lub windy. Brak sztywnego projektowego limitu pięter; ograniczenia wynikają z materiałów, fundamentów, nośności, a w pojazdach także stabilności i obciążenia ramy. Limity techniczne do prototypowania.
 - Widok warstwowy: wyższe kondygnacje i dach ukrywane podczas oglądania wnętrza wybranego piętra. Półprzezroczysty obrys sąsiedniej kondygnacji, zwłaszcza ścian, słupów i belek poniżej przy nadbudowie, pozwala zachować ciągłość podpór.
