@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.4 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.5 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -44,6 +44,12 @@ Najpierw mechaniki jednoosobowe. Potem wspólne podziemne miasto, handel, warszt
 - Widok warstwowy: wyższe kondygnacje i dach ukrywane podczas oglądania wnętrza wybranego piętra. Półprzezroczysty obrys sąsiedniej kondygnacji, zwłaszcza ścian, słupów i belek poniżej przy nadbudowie, pozwala zachować ciągłość podpór.
 - Tryb pełnoekranowego rzutu kondygnacji: kamera z góry pod kątem izometrycznym, dopasowanie kadru do całej powierzchni wybranego piętra (również w wielopiętrowym pojeździe), bez zasłaniania przez wyższe poziomy. Roboczo opcja przybliżania i przesuwania oraz powrotu do zwykłego widoku 3D. Na telefonie maksymalizacja obszaru roboczego w obrębie dostępnego ekranu.
 - Ruiny można rozbierać, naprawiać, rozbudowywać i adaptować na bazę, również naziemną, jeśli zapewniono ochronę przed skażeniem i maszynami. Zamykane drzwi z kluczem blokują normalne wejście nieuprawnionym graczom; później klucze dla współpracowników i uprawnienia miasta. Zasady włamań, przejmowania budynków i ochrony przed destrukcyjnym PvP pozostają do ustalenia.
+
+## Uproszczona wytrzymałość — decyzja dla MVP
+Ta sekcja zastępuje wcześniejsze założenia o szczegółowej analizie sił na pierwszym etapie. Zginanie, ściskanie, rozciąganie, rozkład naprężeń, szczegółowe obciążenia połączeń i podpór oraz wizualizacja naprężeń są odłożone na później. Zachować dane geometrii, materiałów i połączeń, aby umożliwić rozbudowę.
+- Element ma materiał, wymiary, grubość, masę (z objętości i gęstości), maksymalną wytrzymałość w punktach gry oraz stan techniczny 0–100%. Uszkodzenia zmniejszają pozostałą wytrzymałość; przy zerze element jest zniszczony.
+- Robocze wartości odniesienia dla grubości 10 mm: stal 1000 punktów, drewno 300 punktów. Automatyczne skalowanie grubością. Proponowany prosty wariant liniowy: HP_max = HP_10mm × grubość_mm / 10; przy 1 mm stal 100, drewno 30. Alternatywne skalowanie nieliniowe do ustalenia: podane w rozmowie przykłady 10 i około 1 punktu przy 1 mm nie wynikają z proporcji liniowej. Nie traktować punktów jako jednostek inżynieryjnych. Wpływ powierzchni i kształtu na HP do późniejszego wyważenia.
+- Zachować podstawową fizykę pojazdu: masa, nośność osi, moc silnika, przyczepność, spalanie i uproszczone uszkodzenia. Bez pełnego solvera konstrukcyjnego w MVP; proste reguły podparcia i montażu zamiast analizy naprężeń.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
