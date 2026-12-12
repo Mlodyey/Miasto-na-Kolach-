@@ -1,5 +1,5 @@
 # Miasto na kołach — koncepcja gry
-Wersja robocza 0.8 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
+Wersja robocza 0.9 — 12 grudnia 2026. Dokument projektowy, nie opis gotowych funkcji.
 
 ## Wizja
 Otwarty survival postapokaliptyczny bez obowiązkowego finału. Skażone powietrze wymusza życie w szczelnych bunkrach i pojazdach. Eksploracja, odzysk materiałów, własne konstrukcje, logistyka i rozwój bazy są ważniejsze niż walka. Gracz może zostać nomadą, mechanikiem, handlarzem lub budowniczym. Prosta obsługa, głęboka fizyka; nie symulujemy każdej czynności ręcznej.
@@ -67,6 +67,11 @@ Ta sekcja zastępuje wcześniejsze założenia o szczegółowej analizie sił na
 - Przykładowa umowna receptura kilofa: dwie sztabki stalowe po 25 cm oraz kantówka drewniana długości 1 m. Pozostałe narzędzia początkowe: łom, młotek, łopata, siekiera; receptury do wyważenia. Narzędzia mają stan i skuteczność zależną od zastosowania. Broń palna odłożona.
 - Poligon z nieograniczonym katalogiem czterech elementów; boczny przewijany ekwipunek w siatce ze stronami. Dotknięcie zaznacza i podświetla element, pokazuje parametry i umożliwia przenoszenie, obrót, montaż lub odłożenie.
 - Reguły montażu: sztabki i kantówki tworzą ramę, płyty poszycie i podłogi. Docelowo silnik mocowany do odpowiedniej ramy, wyposażenie mieszkalne wymaga odpowiedniej powierzchni, akumulator podstawy lub mocowania. Każdy przedmiot ma dopuszczalne typy montażu.
+
+## Wymiary bazowe i gotowe projekty pojazdów
+- Zatwierdzone elementy początkowe: pełna sztabka stalowa i kantówka drewniana 4 × 4 × 25 cm; blacha stalowa 25 × 25 cm, grubość 1 mm; płyta drewniana 25 × 25 cm, grubość 10 mm.
+- Obok swobodnego konstruktora dostępny katalog gotowych receptur/projektów pojazdów. Gracz wybiera projekt, widzi wymagane materiały i podzespoły oraz braki w ekwipunku; po spełnieniu wymagań może zbudować pojazd bez ręcznego rozmieszczania elementów.
+- Proponowane pierwsze projekty: wózek ręczny, prosty pojazd silnikowy, mały pojazd mieszkalny (kolejne etapy rozwoju). Gotowy pojazd korzysta z tych samych danych części i połączeń co konstrukcja ręczna, można go później rozbudowywać i naprawiać w konstruktorze. Koszty receptur wynikają z listy części, bez darmowego generowania materiałów. Dokładne projekty i koszty do ustalenia podczas prototypowania.
 
 ## Kolejność realizacji
 1. Poligon: płaski plac, nieograniczony katalog, konstruktor 3D, automatyczne połączenia, zapis projektu, tryby budowania i testu.
