@@ -156,4 +156,19 @@ radioAudio.addEventListener('ended',()=>{radioStatus.textContent='Koniec transmi
 radioAudio.addEventListener('error',()=>{radioStatus.textContent='Nagranie niedostępne. Sprawdź połączenie.';radioPlay.textContent='▶ Spróbuj ponownie'});
 radioButton.onclick=()=>{resetJoy();keys.clear();if(!radioDlg.open)radioDlg.showModal();radioStatus.textContent='Naciśnij odtwarzanie, aby odebrać wiadomość Jacka.'};radioPlay.onclick=radioStart;radioClose.onclick=()=>radioDlg.close();radioDlg.addEventListener('close',radioStop);
 
+
+/* Original ambient score, generated locally; no external music assets. */
+const musicButton=document.createElement('button');musicButton.id='ambientMusic';musicButton.style.cssText='position:absolute;right:12px;bottom:154px;width:46px;height:46px;border-radius:50%;z-index:36;font-size:20px';$('view').append(musicButton);
+let musicEnabled=localStorage.getItem('2094-music')!=='off',musicCtx=null,musicGain=null,musicNext=0,musicBar=0;
+function musicLabel(){musicButton.textContent=musicEnabled?'♫':'♪';musicButton.title=musicEnabled?'Wyłącz muzykę':'Włącz muzykę';musicButton.setAttribute('aria-label',musicButton.title);musicButton.setAttribute('aria-pressed',String(musicEnabled))}
+musicLabel();
+function musicInit(){if(!musicEnabled)return;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;if(!musicCtx){musicCtx=new AC();musicGain=musicCtx.createGain();musicGain.gain.value=0;musicGain.connect(musicCtx.destination);musicNext=musicCtx.currentTime+.1}if(musicCtx.state==='suspended')musicCtx.resume().catch(()=>{})}catch{}}
+function musicNote(n,t,d,v,soft){const o=musicCtx.createOscillator(),g=musicCtx.createGain();o.type=soft?'sine':'triangle';o.frequency.value=440*Math.pow(2,(n-69)/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+(soft?1.1:.035));g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(musicGain);o.start(t);o.stop(t+d+.05);o.onended=()=>{o.disconnect();g.disconnect()}}
+const musicChords=[[50,57,65,69],[46,53,62,65],[53,60,65,69],[48,55,62,67],[50,57,64,69],[43,55,62,65],[46,53,60,65],[48,55,64,67]];
+const musicMelody=[[74,69,72],[70,65,69],[72,69,77],[67,72,69],[76,74,69],[67,70,74],[72,65,70],[67,69,64]];
+function musicTick(){musicButton.hidden=!(inBunker||worldMode);if(!musicCtx||musicCtx.state!=='running')return;const t=musicCtx.currentTime,active=musicEnabled&&!document.hidden&&(inBunker||worldMode),duck=!radioAudio.paused;musicGain.gain.setTargetAtTime(active?(duck?.025:.16):0,t,.35);if(!active){musicNext=t+.15;return}if(musicNext<t)musicNext=t+.1;while(musicNext<t+.3){const i=musicBar++%8,ch=musicChords[i],m=musicMelody[i],s=musicNext;musicNote(ch[0]-(inBunker?0:12),s,5.8,.17,true);musicNote(ch[2],s+.1,5.6,.08,true);[1,2,3,2].forEach((j,k)=>musicNote(ch[j],s+k*1.5,2.7,.12,false));m.forEach((n,k)=>musicNote(n,s+.7+k*1.8,2.5,.10,false));musicNext+=6}}
+musicButton.onclick=()=>{musicEnabled=!musicEnabled;localStorage.setItem('2094-music',musicEnabled?'on':'off');musicLabel();if(musicEnabled)musicInit();musicTick()};
+document.addEventListener('pointerdown',()=>{if(inBunker||worldMode)musicInit()},{passive:true});
+setInterval(musicTick,150);musicTick();
+
 </script></html>
