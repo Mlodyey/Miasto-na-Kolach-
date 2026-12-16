@@ -81,3 +81,10 @@ Ta sekcja zastępuje wcześniejsze założenia o szczegółowej analizie sił na
 5. Połączenie pętli eksploracja–odzysk–budowa–wyprawa.
 6. Rozbudowa świata, mechanika szczegółowa, gospodarka i multiplayer.
 Technologia docelowo przeglądarkowa, JavaScript/TypeScript, priorytet płynności na telefonie (Safari). Dobór silnika fizycznego i dokładne parametry wymagają prototypowania.
+
+## Anira i stacja kosmiczna — ustalenia 16 grudnia 2026
+- Anira jest postacią wspierającą graczy z cywilnej stacji kosmicznej na orbicie Ziemi. Obserwuje sytuację, przekazuje komunikaty, ostrzeżenia o skażeniu i maszynach, informacje o zasobach oraz zadania. Docelowo możliwe dynamiczne reakcje AI na stan świata i działania graczy.
+- Awatar: prywatny awatar HeyGen „Anira”, wybrany cywilny wygląd (drugi wariant), ID 248446aed0b741350e817027cca4c1e8. Wybrany głos Cassidy – Expressive & Imaginative, ID 95d52e056b7b495dab8f090b44fa2ec4; dialogi po polsku, wymowa do sprawdzenia. Pierwsza próbka wideo: ff2c7f307394123005740311e9842f77. Planowana sceneria kolejnych transmisji: wnętrze stacji, widok Ziemi za oknem.
+- Wątek ratowania stacji ujawnia się dopiero po osiągnięciu odpowiednio wysokiego poziomu rozwoju technologicznego, nie po ustalonej liczbie godzin czy dni. Każdy gracz lub społeczność rozwija się we własnym tempie. Przykładowe warunki: rozwinięta baza, energetyka, warsztat i zaplecze przemysłowe; konkretne progi do ustalenia.
+- Proponowany zwrot: stacja traci możliwość utrzymania orbity i Anira potrzebuje pomocy. Gracze rozwijają technologie kosmiczne i mogą zbudować pojazd zdolny dotrzeć do stacji. Misja stanowi późny etap rozwoju, nie obowiązkowy finał gry. Szczegóły awarii i realizacji do ustalenia.
+- Powyższe to koncepcja fabularna, nie wdrożone mechaniki.
